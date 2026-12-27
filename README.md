@@ -145,6 +145,22 @@ Container runtime:
 Software responsible for running containers. Read Container Runtimes to learn more.
 
 
+<img width="1277" height="624" alt="Screenshot 2026-12-27 at 10 09 48 PM" src="https://github.com/user-attachments/assets/9d29fa09-73bd-449d-9d59-a2c19e8f6095" />
+
+<img width="1279" height="656" alt="Screenshot 2026-12-27 at 10 10 19 PM" src="https://github.com/user-attachments/assets/b03a1b64-61d2-43bf-ac6a-2d0eb015546f" />
+
+<img width="1030" height="642" alt="Screenshot 2026-12-27 at 10 11 30 PM" src="https://github.com/user-attachments/assets/6a11599e-c8b4-4c69-882c-92ce2f76dd26" />
+
+<img width="1128" height="670" alt="Screenshot 2026-12-27 at 10 11 51 PM" src="https://github.com/user-attachments/assets/08a2b82b-fbab-4622-995c-f9397f9dd843" />
+
+<img width="1252" height="555" alt="Screenshot 2026-12-27 at 10 15 55 PM" src="https://github.com/user-attachments/assets/b225496f-e467-4dbc-b55b-ea2f7474e24f" />
+
+<img width="1122" height="647" alt="Screenshot 2026-12-27 at 10 12 08 PM" src="https://github.com/user-attachments/assets/7d592d2e-d2d4-4399-a591-98a7ce13d33c" />
+
+
+
+
+
 
 Case:4  A note on Secrets:
 
