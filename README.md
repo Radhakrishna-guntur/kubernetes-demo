@@ -175,6 +175,8 @@ Software responsible for running containers. Read Container Runtimes to learn mo
 <img width="946" height="599" alt="Screenshot 2026-12-30 at 3 26 49 PM" src="https://github.com/user-attachments/assets/6c4d40a4-0484-460d-8601-361148f6e596" />
 
 
+<img width="943" height="613" alt="Screenshot 2026-12-30 at 4 45 23 PM" src="https://github.com/user-attachments/assets/c2493123-5b97-4f3d-bdd8-1503f8039bda" />
+<img width="958" height="652" alt="Screenshot 2026-12-30 at 5 04 29 PM" src="https://github.com/user-attachments/assets/ec4b4665-a92a-4b16-bc95-c3adf3745eee" />
 
 Case:4  A note on Secrets:
 
