@@ -171,7 +171,7 @@ Software responsible for running containers. Read Container Runtimes to learn mo
 <img width="936" height="652" alt="Screenshot 2026-12-29 at 4 08 02 PM" src="https://github.com/user-attachments/assets/97ad622f-e54c-47a2-bf61-1266ee16052c" />
 <img width="944" height="676" alt="Screenshot 2026-12-29 at 4 15 23 PM" src="https://github.com/user-attachments/assets/137ebe71-1930-4c00-81ea-e91a7a879c0e" />
 <img width="938" height="700" alt="Screenshot 2026-12-30 at 1 17 56 PM" src="https://github.com/user-attachments/assets/1f9604a2-866e-49eb-a599-3604a7b3a8a6" />
-<img width="2880" height="1800" alt="Screenshot 2026-12-30 at 2 34 20 PM" src="https://github.com/user-attachments/assets/63baaa5f-ad4e-464d-8851-28e9fedd6997" />
+
 <img width="946" height="599" alt="Screenshot 2026-12-30 at 3 26 49 PM" src="https://github.com/user-attachments/assets/6c4d40a4-0484-460d-8601-361148f6e596" />
 
 
