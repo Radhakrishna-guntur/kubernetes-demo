@@ -185,6 +185,16 @@ Software responsible for running containers. Read Container Runtimes to learn mo
 <img width="950" height="391" alt="Screenshot 2026-12-30 at 5 11 26 PM" src="https://github.com/user-attachments/assets/433c486c-97be-4c3b-b217-063b2c5db1ab" />
 
 
+<img width="955" height="386" alt="Screenshot 2026-12-30 at 5 27 39 PM" src="https://github.com/user-attachments/assets/33d08ad1-8d5f-448f-8157-e1baef4fb7b4" />
+<img width="1068" height="360" alt="Screenshot 2026-12-30 at 5 31 18 PM" src="https://github.com/user-attachments/assets/42ca36f4-0a05-4bb1-b0e9-b7b3575d0a71" />
+<img width="947" height="398" alt="Screenshot 2026-12-30 at 5 31 44 PM" src="https://github.com/user-attachments/assets/58646399-67e4-4527-acaf-49990f844d9d" />
+<img width="637" height="406" alt="Screenshot 2026-12-30 at 5 32 59 PM" src="https://github.com/user-attachments/assets/c52b590a-3bec-4828-bf82-4aa78ddadb24" />
+<img width="496" height="574" alt="Screenshot 2026-12-30 at 5 33 50 PM" src="https://github.com/user-attachments/assets/60ff720b-2c81-4c4c-b399-cf07b620b8d7" />
+<img width="862" height="633" alt="Screenshot 2026-12-30 at 5 34 31 PM" src="https://github.com/user-attachments/assets/99508a54-f396-41b4-9a6b-2bbfe98b9a1f" />
+<img width="1128" height="529" alt="Screenshot 2026-12-30 at 5 35 10 PM" src="https://github.com/user-attachments/assets/bc1b97d3-7677-41a7-be3f-5fadb88bfc0e" />
+<img width="583" height="637" alt="Screenshot 2026-12-30 at 5 36 04 PM" src="https://github.com/user-attachments/assets/336636b7-c402-4ad2-b438-0f8b0f97d775" />
+<img width="1075" height="351" alt="Screenshot 2026-12-30 at 5 36 20 PM" src="https://github.com/user-attachments/assets/485e0ae3-5db8-4ae0-bed1-516c83b8468b" />
+<img width="1069" height="314" alt="Screenshot 2026-12-30 at 5 37 05 PM" src="https://github.com/user-attachments/assets/d3342806-e157-4b1e-b4a5-3379df9216cd" />
 
 
 
