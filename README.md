@@ -160,6 +160,19 @@ Software responsible for running containers. Read Container Runtimes to learn mo
 
 <img width="523" height="694" alt="Screenshot 2026-12-28 at 12 02 48 PM" src="https://github.com/user-attachments/assets/77f5dbff-23c8-4792-b045-24c2cca4a76e" />
 
+<img width="936" height="692" alt="Screenshot 2026-12-28 at 5 57 29 PM" src="https://github.com/user-attachments/assets/7d96755c-2e16-4624-a5e5-9d0ce01fc338" />
+<img width="941" height="702" alt="Screenshot 2026-12-28 at 6 14 02 PM" src="https://github.com/user-attachments/assets/5e1a4235-0fc5-4a18-a0bc-43a0c3ded20f" />
+<img width="944" height="686" alt="Screenshot 2026-12-28 at 6 14 20 PM" src="https://github.com/user-attachments/assets/cc3395dd-7809-42bc-9928-1503d1a2cb59" />
+<img width="945" height="711" alt="Screenshot 2026-12-28 at 9 12 12 PM" src="https://github.com/user-attachments/assets/87269acb-6648-4056-8246-f1d8fff4e7fe" />
+
+
+<img width="945" height="722" alt="Screenshot 2026-12-29 at 1 39 49 PM" src="https://github.com/user-attachments/assets/b3d45eeb-4441-4b5f-b728-832022e8a126" />
+<img width="909" height="666" alt="Screenshot 2026-12-29 at 3 52 03 PM" src="https://github.com/user-attachments/assets/3533915a-d26b-4ce3-8ac8-126acfa0a686" />
+<img width="936" height="652" alt="Screenshot 2026-12-29 at 4 08 02 PM" src="https://github.com/user-attachments/assets/97ad622f-e54c-47a2-bf61-1266ee16052c" />
+<img width="944" height="676" alt="Screenshot 2026-12-29 at 4 15 23 PM" src="https://github.com/user-attachments/assets/137ebe71-1930-4c00-81ea-e91a7a879c0e" />
+<img width="938" height="700" alt="Screenshot 2026-12-30 at 1 17 56 PM" src="https://github.com/user-attachments/assets/1f9604a2-866e-49eb-a599-3604a7b3a8a6" />
+<img width="2880" height="1800" alt="Screenshot 2026-12-30 at 2 34 20 PM" src="https://github.com/user-attachments/assets/63baaa5f-ad4e-464d-8851-28e9fedd6997" />
+<img width="946" height="599" alt="Screenshot 2026-12-30 at 3 26 49 PM" src="https://github.com/user-attachments/assets/6c4d40a4-0484-460d-8601-361148f6e596" />
 
 
 
