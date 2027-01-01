@@ -365,5 +365,23 @@ This approach helps maintain a clean separation between shared configurations an
 
 
 
+<img width="943" height="613" alt="Screenshot 2026-12-30 at 4 45 23 PM" src="https://github.com/user-attachments/assets/7459cd94-3379-48f0-82c1-586ca8a7c0b2" />
+<img width="937" height="546" alt="Screenshot 2026-12-30 at 5 08 30 PM" src="https://github.com/user-attachments/assets/6ac385fa-5f77-4cc5-99d5-6b6c6cde7662" />
+<img width="1421" height="733" alt="Screenshot 2026-12-30 at 5 11 11 PM" src="https://github.com/user-attachments/assets/e3d2be3d-be26-4111-9639-7af535408d4a" />
+<img width="950" height="391" alt="Screenshot 2026-12-30 at 5 11 26 PM" src="https://github.com/user-attachments/assets/f95446a3-fd8d-4ee7-ba19-ffe10fb7cbdd" />
+<img width="955" height="386" alt="Screenshot 2026-12-30 at 5 27 39 PM" src="https://github.com/user-attachments/assets/e8cc94fe-d242-4b04-a144-4d0df51d4da9" />
+<img width="1068" height="360" alt="Screenshot 2026-12-30 at 5 31 18 PM" src="https://github.com/user-attachments/assets/ae0d13a9-8bde-49fa-9cb8-3304b245f143" />
+<img width="947" height="398" alt="Screenshot 2026-12-30 at 5 31 44 PM" src="https://github.com/user-attachments/assets/c505950a-53f5-4b0c-ae06-c9542c051a1b" />
+<img width="637" height="406" alt="Screenshot 2026-12-30 at 5 32 59 PM" src="https://github.com/user-attachments/assets/a9d1d81c-d964-419c-8c70-5d939b4b3f6f" />
+<img width="496" height="574" alt="Screenshot 2026-12-30 at 5 33 50 PM" src="https://github.com/user-attachments/assets/4622bfe7-117a-4861-b2f7-65f22b40a049" />
+<img width="862" height="633" alt="Screenshot 2026-12-30 at 5 34 31 PM" src="https://github.com/user-attachments/assets/b27d35f6-568a-49b2-aca1-e299a673b3e3" />
+<img width="1128" height="529" alt="Screenshot 2026-12-30 at 5 35 10 PM" src="https://github.com/user-attachments/assets/2bc50b31-ef2f-469c-afc9-62be2b673fd0" />
+<img width="583" height="637" alt="Screenshot 2026-12-30 at 5 36 04 PM" src="https://github.com/user-attachments/assets/883c9244-eea5-43f7-9d0b-55c5ad213d2a" />
+<img width="1075" height="351" alt="Screenshot 2026-12-30 at 5 36 20 PM" src="https://github.com/user-attachments/assets/06e0adc3-15bd-4473-b968-fa3c007ffad3" />
+<img width="1069" height="314" alt="Screenshot 2026-12-30 at 5 37 05 PM" src="https://github.com/user-attachments/assets/384e26d9-aa71-484f-a694-778081ef077d" />
+
+
+
+
 
 
